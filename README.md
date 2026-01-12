@@ -10,5 +10,5 @@ This repository contains my step-by-step practice, examples, and notes while lea
 - 🔹 Language: **Rust**
 - 🔹 Purpose: Learning Rust from basics to advanced
 - 🔹 Content: Code examples, practice files, and notes
-- 
+  
 ---
